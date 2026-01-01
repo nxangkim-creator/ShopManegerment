@@ -1,0 +1,50 @@
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).exe
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).deps.json
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).runtimeconfig.json
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).dll
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).pdb
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormMain.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).csproj.GenerateResource.cache
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).AssemblyInfoInputs.cache
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).AssemblyInfo.cs
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).csproj.CoreCompileInputs.cache
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).dll
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\refint\ShopManegerment(2).dll
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).pdb
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).genruntimeconfig.cache
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ref\ShopManegerment(2).dll
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.Properties.Resources.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormLogin.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCategory.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCategoryFood.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCategoryDrink.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormSupplier.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormEmployees.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCustomer.resources
+C:\Users\MSI\OneDrive\Apps\Desktop\C#\C# Code\Project\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormStock.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.Properties.Resources.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCategory.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCategoryDrink.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCategoryFood.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormCustomer.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormEmployees.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormLogin.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormMain.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormStock.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment_2_.ShopManegerment_2_.FormSupplier.resources
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).csproj.GenerateResource.cache
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).AssemblyInfoInputs.cache
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).AssemblyInfo.cs
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).csproj.CoreCompileInputs.cache
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).dll
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\refint\ShopManegerment(2).dll
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).pdb
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).exe
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).deps.json
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).runtimeconfig.json
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).dll
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\bin\Debug\net8.0-windows\ShopManegerment(2).pdb
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ShopManegerment(2).genruntimeconfig.cache
+D:\c#\ShopManegerment(3)\ShopManegerment(2)\ShopManegerment(2)\obj\Debug\net8.0-windows\ref\ShopManegerment(2).dll

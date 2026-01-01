@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="ShopManegerment_2_\FormCategory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormCategoryDrink.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormCategoryFood.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormEmployees.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ShopManegerment_2_\FormSupplier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
